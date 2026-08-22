@@ -1,0 +1,6 @@
+{
+  "name": "Double Chance Lottery UI",
+  "description": "A pixel-perfect recreation of a vintage lottery/betting kiosk interface featuring a number grid, betting chips, Andar/Bahar selections, and a spinning wheel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
